@@ -1,4 +1,4 @@
-# Echo LV Volume Contrast Analysis
+# Large-Scale Artificial Intelligence Analysis Reveals Systematic Differences in Left Ventricular Volumes Between Ultrasound Enhancing Agent and Non-Contrast Echocardiography
 
 Code and analysis for a large-scale AI study evaluating systematic differences in left ventricular (LV) volumes measured from echocardiography performed with an ultrasound enhancing agent (contrast) versus non-contrast imaging.
 
